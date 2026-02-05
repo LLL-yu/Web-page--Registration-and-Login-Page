@@ -1,1 +1,4 @@
-# Web-page--Registration-and-Login-Page
+基于HTML+CSS+JS搭建的注册和登录动态页面。<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;欢迎交流学习！！！<br/>
+部分内容及图片源自网络转载，版权归作者及授权人所有，若您发现有侵害您的权利，请联系我们进行删除处理。<br/>
+谢谢 !
